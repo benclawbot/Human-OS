@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="414" viewBox="0 0 1200 414" role="img" aria-labelledby="title">
+<title id="title">Human OS · @benclawbot</title>
+<defs><clipPath id="scene"><path d="M730 49H1200V414H730Z"/></clipPath></defs>
+<rect width="1200" height="414" fill="#f4ecde"/>
+<path d="M0 0H1200V8H0Z" fill="#cd7255"/><path d="M68 68H1131 M68 388H1131" stroke="#7e362c" stroke-opacity=".45"/>
+<text x="70" y="50" fill="#7e362c" font-family="monospace" font-size="16" font-weight="bold" letter-spacing="1.8">PROJECT HOUSE / LEARNING, WELLBEING &amp; OUTDOORS</text>
+<text x="1131" y="50" text-anchor="end" fill="#362719" font-family="monospace" font-size="15">@BENCLAWBOT</text>
+<g clip-path="url(#scene)"><path d="M742 65H1150 M742 365H1150 M740 65V365 M1090 65V365" fill="none" stroke="#7e362c" opacity=".27"/><rect x="785" y="110" width="314" height="29" fill="#cd7255" opacity="0.22"/><circle cx="800" cy="124.5" r="9" fill="#7e362c"/><rect x="785" y="159" width="298" height="29" fill="#cd7255" opacity="0.33"/><circle cx="851" cy="173.5" r="9" fill="#7e362c"/><rect x="785" y="208" width="282" height="29" fill="#cd7255" opacity="0.44"/><circle cx="902" cy="222.5" r="9" fill="#7e362c"/><rect x="785" y="257" width="266" height="29" fill="#cd7255" opacity="0.55"/><circle cx="953" cy="271.5" r="9" fill="#7e362c"/><rect x="785" y="306" width="250" height="29" fill="#cd7255" opacity="0.66"/><circle cx="1004" cy="320.5" r="9" fill="#7e362c"/><path d="M800 124 851 173 902 222 953 271 1004 320" stroke="#7e362c" stroke-dasharray="4 6" stroke-width="1.8" fill="none"/></g>
+<text fill="#362719" font-family="DejaVu Sans, Helvetica, sans-serif" font-weight="bold" font-size="97" letter-spacing="-3"><tspan x="68" y="210">Human OS</tspan></text>
+<text fill="#362719" fill-opacity=".92" font-family="DejaVu Sans, Helvetica, sans-serif" font-size="23" letter-spacing="-.25"><tspan x="70" y="323">Keep daily reflections, personal experiments and</tspan><tspan x="70" y="357">weekly reviews on your own device. No account…</tspan></text>
+</svg>
