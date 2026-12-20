@@ -1,6 +1,6 @@
 # Human OS
 
-![Human OS · Project House](assets/project-house-hero.svg)
+![Human OS · Project House](assets/project-house-research-hero.webp)
 
 
 A quiet, mobile-first personal recursive-improvement PWA. **No AI service, no account, no backend, no telemetry.** Designed with the approved dark, mountain-at-dawn wellness visual direction.
